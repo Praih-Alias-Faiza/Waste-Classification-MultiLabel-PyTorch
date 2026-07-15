@@ -9,7 +9,7 @@
 
 ## 👥 Group Members
 1. **Zaneera Gul** (023-22-0177)
-2. **Praih Alias Faiza** (023-222-0055)
+2. **Praih Alias Faiza** (023-22-0055)
 
 ---
 
@@ -62,4 +62,4 @@ The project pipeline saves the following assets inside the notebook workspace up
 ## 🛠️ How to Setup and Run
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git](https://github.com/Praih-Alias-Faiza/Waste-Classification-MultiLabel-PyTorch.git)
+   git clone (https://github.com/Praih-Alias-Faiza/Waste-Classification-MultiLabel-PyTorch.git)
